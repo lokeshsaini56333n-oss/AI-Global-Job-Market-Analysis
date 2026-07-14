@@ -1,0 +1,51 @@
+industry,year,predicted_ai_adoption
+Consulting,2026,0.207
+Consulting,2027,0.221
+Consulting,2028,0.234
+Consulting,2029,0.248
+Consulting,2030,0.261
+Education,2026,0.218
+Education,2027,0.233
+Education,2028,0.247
+Education,2029,0.262
+Education,2030,0.277
+Energy,2026,0.23
+Energy,2027,0.246
+Energy,2028,0.262
+Energy,2029,0.278
+Energy,2030,0.294
+Finance,2026,0.249
+Finance,2027,0.266
+Finance,2028,0.283
+Finance,2029,0.3
+Finance,2030,0.317
+Healthcare,2026,0.197
+Healthcare,2027,0.211
+Healthcare,2028,0.224
+Healthcare,2029,0.238
+Healthcare,2030,0.252
+Information Technology,2026,0.236
+Information Technology,2027,0.252
+Information Technology,2028,0.268
+Information Technology,2029,0.284
+Information Technology,2030,0.3
+Logistics,2026,0.205
+Logistics,2027,0.218
+Logistics,2028,0.231
+Logistics,2029,0.244
+Logistics,2030,0.257
+Manufacturing,2026,0.221
+Manufacturing,2027,0.236
+Manufacturing,2028,0.251
+Manufacturing,2029,0.265
+Manufacturing,2030,0.28
+Marketing,2026,0.196
+Marketing,2027,0.208
+Marketing,2028,0.221
+Marketing,2029,0.234
+Marketing,2030,0.247
+Retail,2026,0.234
+Retail,2027,0.25
+Retail,2028,0.266
+Retail,2029,0.282
+Retail,2030,0.298
